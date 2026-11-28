@@ -1,0 +1,15 @@
+# Drone Security Analyst Agent — Python 3.11, Windows 11, CPU-only.
+numpy>=2.0.2,<2.3
+opencv-python<5
+pillow
+pandas
+pydantic
+python-dotenv
+pytest
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+chromadb
+sentence-transformers
